@@ -1,9 +1,5 @@
-import { fileURLToPath } from 'node:url'
 import comments from '@eslint-community/eslint-plugin-eslint-comments/configs'
-import {
-  defineConfig,
-  includeIgnoreFile
-} from 'eslint/config'
+import { defineConfig } from 'eslint/config'
 import importNewlines from 'eslint-plugin-import-newlines'
 import importX from 'eslint-plugin-import-x'
 import jsdoc from 'eslint-plugin-jsdoc'
@@ -14,10 +10,7 @@ import unicorn from 'eslint-plugin-unicorn'
 import { neostandard } from 'neostandard'
 import tseslint from 'typescript-eslint'
 
-const gitignore = fileURLToPath(new URL('.gitignore', import.meta.url))
-
 export default defineConfig([
-  includeIgnoreFile(gitignore, { gitignoreResolution: true }),
   ...neostandard({ ts: true }),
   {
     files: ['**/*.{js,cjs,mjs,ts,cts,mts}'],
