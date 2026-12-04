@@ -20,7 +20,7 @@
   "devDependencies": {
     "@munierujp/eslint-config": "33.1.0",
     "@tsconfig/bases": "1.0.30",
-    "@types/node": "22.20.7",
+    "@types/node": "26.6.11",
     "eslint": "10.15.0",
     "rollup": "4.59.0",
     "typescript": "6.0.3"
