@@ -8,7 +8,7 @@ It adds `javascript:` prefix to code.
 
 ## Requirements
 
-- Node.js v18 or later
+- Node.js v22 or later
 - Rollup v2/v3/v4
 
 ## Installation
