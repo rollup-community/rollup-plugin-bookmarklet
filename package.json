@@ -3,7 +3,7 @@
   "version": "5.0.12",
   "description": "Rollup plugin for bookmarklet",
   "scripts": {
-    "lint": "eslint --ignore-path .gitignore '**/*.{js,cjs,mjs,ts,cts,mts}'"
+    "lint": "eslint ."
   },
   "files": [
     "index.js",
@@ -18,10 +18,10 @@
     "rollup": "^2.0.0 || ^3.0.0 || ^4.0.0"
   },
   "devDependencies": {
-    "@munierujp/eslint-config-typescript": "47.1.1",
+    "@munierujp/eslint-config": "33.1.0",
     "@tsconfig/bases": "1.0.30",
     "@types/node": "22.20.7",
-    "eslint": "8.57.1",
+    "eslint": "10.15.0",
     "rollup": "4.59.0",
     "typescript": "6.0.3"
   },
