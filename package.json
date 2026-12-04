@@ -21,7 +21,7 @@
     "@munierujp/eslint-config-typescript": "47.1.1",
     "@tsconfig/bases": "1.0.30",
     "@types/node": "22.20.7",
-    "eslint": "8.57.1",
+    "eslint": "9.39.5",
     "rollup": "4.59.0",
     "typescript": "6.0.3"
   },
