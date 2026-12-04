@@ -1,3 +1,9 @@
 {
-  "extends": "@tsconfig/node18/tsconfig.json"
+  "extends": [
+    "@tsconfig/bases/strictest",
+    "@tsconfig/bases/node22"
+  ],
+  "compilerOptions": {
+    "lib": ["es2023"]
+  }
 }
