@@ -22,7 +22,7 @@
     "@tsconfig/bases": "1.0.30",
     "@types/node": "22.20.7",
     "eslint": "10.15.0",
-    "rollup": "4.59.0",
+    "rollup": "4.68.9",
     "typescript": "6.0.3"
   },
   "repository": {
