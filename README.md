@@ -1,4 +1,4 @@
-[![npm version](https://badge.fury.io/js/rollup-plugin-bookmarklet.svg)](https://badge.fury.io/js/rollup-plugin-bookmarklet)
+[![npm version](https://img.shields.io/npm/v/rollup-plugin-bookmarklet)](https://www.npmjs.com/package/rollup-plugin-bookmarklet)
 [![lint](https://github.com/rollup-community/rollup-plugin-bookmarklet/actions/workflows/lint.yml/badge.svg)](https://github.com/rollup-community/rollup-plugin-bookmarklet/actions/workflows/lint.yml)
 
 # rollup-plugin-bookmarklet
