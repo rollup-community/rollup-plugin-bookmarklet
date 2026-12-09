@@ -17,7 +17,7 @@ It adds `javascript:` prefix to code.
 
 ```sh
 # npm
-npm i -D rollup-plugin-bookmarklet
+npm install -D rollup-plugin-bookmarklet
 ```
 
 ```sh
