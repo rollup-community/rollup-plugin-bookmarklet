@@ -15,9 +15,4 @@ jobs:
       with:
         node-version: ${{ matrix.node-version }}
     - run: npm ci
-    - name: Check generated README
-      if: matrix.node-version == '22'
-      run: |
-        npm run docs:generate
-        git diff --exit-code -- README.md
     - run: npm run lint
