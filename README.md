@@ -13,23 +13,34 @@ It adds `javascript:` prefix to code.
 
 ## Installation
 
-npm:
+<!-- automd:pm-install dev no-auto separate -->
 
 ```sh
-npm i -D rollup-plugin-bookmarklet
+# npm
+npm install -D rollup-plugin-bookmarklet
 ```
 
-Yarn:
-
 ```sh
+# yarn
 yarn add -D rollup-plugin-bookmarklet
 ```
 
-pnpm:
-
 ```sh
+# pnpm
 pnpm add -D rollup-plugin-bookmarklet
 ```
+
+```sh
+# bun
+bun install -D rollup-plugin-bookmarklet
+```
+
+```sh
+# deno
+deno install --dev npm:rollup-plugin-bookmarklet
+```
+
+<!-- /automd -->
 
 ## Usage
 
