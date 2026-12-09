@@ -3,6 +3,7 @@
   "version": "5.0.12",
   "description": "Rollup plugin for bookmarklet",
   "scripts": {
+    "lint:secrets": "bash -o pipefail -c 'git ls-files -z --cached --deduplicate | xargs -0 secretlint --no-glob --no-gitignore --'",
     "lint": "eslint ."
   },
   "files": [
@@ -23,6 +24,7 @@
     "@types/node": "22.20.7",
     "eslint": "10.15.0",
     "rollup": "4.59.0",
+    "secretlint": "14.1.0",
     "typescript": "6.0.3"
   },
   "repository": {
