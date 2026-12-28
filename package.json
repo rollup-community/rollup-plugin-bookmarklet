@@ -13,7 +13,22 @@
   ],
   "main": "index.js",
   "types": "index.d.ts",
-  "packageManager": "npm@11.21.3",
+  "packageManager": "npm@12.2.3",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^22.22.2 || ^24.15.0 || 26.x",
+      "onFail": "error"
+    },
+    "packageManager": {
+      "name": "npm",
+      "version": ">=12.2.3 <13",
+      "onFail": "error"
+    }
+  },
+  "allowScripts": {
+    "fsevents": false
+  },
   "engines": {
     "node": ">=22"
   },
@@ -23,7 +38,7 @@
   "devDependencies": {
     "@munierujp/eslint-config": "33.1.0",
     "@tsconfig/bases": "1.0.31",
-    "@types/node": "22.20.7",
+    "@types/node": "26.6.12",
     "eslint": "10.17.0",
     "lockfile-lint": "5.1.1",
     "rollup": "4.71.1",

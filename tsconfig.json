@@ -1,7 +1,7 @@
 {
   "extends": [
     "@tsconfig/bases/strictest",
-    "@tsconfig/bases/node22"
+    "@tsconfig/bases/node26"
   ],
   "compilerOptions": {
     "lib": ["es2023"]
