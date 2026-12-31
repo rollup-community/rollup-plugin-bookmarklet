@@ -43,7 +43,7 @@
     "lockfile-lint": "5.1.2",
     "rollup": "4.71.1",
     "secretlint": "15.5.0",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "repository": {
     "type": "git",
