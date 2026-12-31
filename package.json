@@ -42,7 +42,7 @@
     "eslint": "10.17.0",
     "lockfile-lint": "5.1.2",
     "rollup": "4.71.1",
-    "secretlint": "15.4.0",
+    "secretlint": "15.5.0",
     "typescript": "6.0.3"
   },
   "repository": {
